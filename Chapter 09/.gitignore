@@ -1,0 +1,22 @@
+# Playwright authentication state
+playwright/.auth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
+# Screenshots and test artifacts
+*.png
+*.mp4
+*.webm
+
+# Test results
+test-results/
+playwright-report/
+playwright/.auth
